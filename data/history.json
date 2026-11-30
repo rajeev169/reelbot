@@ -1095,6 +1095,30 @@
       "title": "Natural ways to make your water taste delicious",
       "file": "out/20261129-122101-2_tasty-no-sugar-ways-to-flavour-water.mp4",
       "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
+    },
+    {
+      "id": "20261130-140927-1",
+      "date": "2026-11-30",
+      "category": "mindset",
+      "topic": "journaling prompts for a calmer evening",
+      "template": "myth_vs_fact",
+      "voice": "en-GB-SoniaNeural",
+      "status": "failed",
+      "title": "Calm Your Mind With Evening Journaling",
+      "file": "out/20261130-140927-1_journaling-prompts-for-a-calmer-evening.mp4",
+      "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
+    },
+    {
+      "id": "20261130-141019-2",
+      "date": "2026-11-30",
+      "category": "sleep",
+      "topic": "how to make your bedroom better for sleep",
+      "template": "three_quick_tips",
+      "voice": "en-AU-NatashaNeural",
+      "status": "failed",
+      "title": "Three simple ways to upgrade your bedroom for better rest",
+      "file": "out/20261130-141019-2_how-to-make-your-bedroom-better-for-slee.mp4",
+      "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
     }
   ]
 }
