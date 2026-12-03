@@ -1143,6 +1143,30 @@
       "title": "Quick food label reading habits",
       "file": "out/20261201-214549-2_how-to-read-a-food-label-in-20-seconds.mp4",
       "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
+    },
+    {
+      "id": "20261203-025155-1",
+      "date": "2026-12-03",
+      "category": "grooming",
+      "topic": "how to prep your skin before makeup",
+      "template": "mistake_to_avoid",
+      "voice": "en-GB-SoniaNeural",
+      "status": "failed",
+      "title": "Stop making this common skin prep mistake before makeup",
+      "file": "out/20261203-025155-1_how-to-prep-your-skin-before-makeup.mp4",
+      "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
+    },
+    {
+      "id": "20261203-025235-2",
+      "date": "2026-12-03",
+      "category": "hydration",
+      "topic": "easy habits to drink more water through the day",
+      "template": "morning_routine_walkthrough",
+      "voice": "en-US-AvaNeural",
+      "status": "failed",
+      "title": "My simple morning routine for better hydration",
+      "file": "out/20261203-025235-2_easy-habits-to-drink-more-water-through-.mp4",
+      "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
     }
   ]
 }
