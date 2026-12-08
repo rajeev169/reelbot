@@ -1263,6 +1263,30 @@
       "title": "Stop late night scrolling with 3 easy steps",
       "file": "out/20261207-135858-2_simple-habits-to-avoid-late-night-scroll.mp4",
       "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
+    },
+    {
+      "id": "20261208-144805-1",
+      "date": "2026-12-08",
+      "category": "mindset",
+      "topic": "how to stop comparing your routine to influencers",
+      "template": "morning_routine_walkthrough",
+      "voice": "en-IN-NeerjaNeural",
+      "status": "failed",
+      "title": "Stepping off the comparison treadmill",
+      "file": "out/20261208-144805-1_how-to-stop-comparing-your-routine-to-in.mp4",
+      "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
+    },
+    {
+      "id": "20261208-144848-2",
+      "date": "2026-12-08",
+      "category": "haircare",
+      "topic": "simple hair oiling habits and how to do them properly",
+      "template": "question_and_answer",
+      "voice": "en-GB-SoniaNeural",
+      "status": "failed",
+      "title": "How to oil your hair properly",
+      "file": "out/20261208-144848-2_simple-hair-oiling-habits-and-how-to-do-.mp4",
+      "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
     }
   ]
 }
