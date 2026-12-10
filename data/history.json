@@ -1309,6 +1309,30 @@
       "title": "Beat the afternoon slump with these 3 easy snack swaps",
       "file": "out/20261209-171240-2_healthy-snack-swaps-for-the-afternoon-sl.mp4",
       "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
+    },
+    {
+      "id": "20261210-184257-1",
+      "date": "2026-12-10",
+      "category": "mindset",
+      "topic": "small self-care habits that take under 10 minutes",
+      "template": "myth_vs_fact",
+      "voice": "en-IN-NeerjaNeural",
+      "status": "failed",
+      "title": "Quick Self-Care Habits Under Ten Minutes",
+      "file": "out/20261210-184257-1_small-self-care-habits-that-take-under-1.mp4",
+      "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
+    },
+    {
+      "id": "20261210-184350-2",
+      "date": "2026-12-10",
+      "category": "hydration",
+      "topic": "signs your daily routine may need more water",
+      "template": "morning_routine_walkthrough",
+      "voice": "en-US-JennyNeural",
+      "status": "failed",
+      "title": "My Morning Hydration Routine Walkthrough",
+      "file": "out/20261210-184350-2_signs-your-daily-routine-may-need-more-w.mp4",
+      "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
     }
   ]
 }
