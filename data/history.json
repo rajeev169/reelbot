@@ -1381,6 +1381,30 @@
       "title": "My Gentle Weekly Scalp Care Routine",
       "file": "out/20261212-184337-2_a-weekly-scalp-care-routine.mp4",
       "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
+    },
+    {
+      "id": "20261213-181110-1",
+      "date": "2026-12-13",
+      "category": "skincare",
+      "topic": "why sunscreen matters even on cloudy days",
+      "template": "simple_checklist",
+      "voice": "en-US-AriaNeural",
+      "status": "failed",
+      "title": "Cloudy Day Skincare Habits",
+      "file": "out/20261213-181110-1_why-sunscreen-matters-even-on-cloudy-day.mp4",
+      "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
+    },
+    {
+      "id": "20261213-181137-2",
+      "date": "2026-12-13",
+      "category": "nutrition",
+      "topic": "how to build a balanced plate without counting calories",
+      "template": "question_and_answer",
+      "voice": "en-US-AvaNeural",
+      "status": "failed",
+      "title": "Build a balanced plate without counting calories",
+      "file": "out/20261213-181137-2_how-to-build-a-balanced-plate-without-co.mp4",
+      "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
     }
   ]
 }
