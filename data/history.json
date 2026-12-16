@@ -1453,6 +1453,30 @@
       "title": "How to layer your skincare products correctly",
       "file": "out/20261215-233730-2_how-to-layer-skincare-products-in-the-ri.mp4",
       "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
+    },
+    {
+      "id": "20261216-144237-1",
+      "date": "2026-12-16",
+      "category": "nutrition",
+      "topic": "smart ways to eat more fibre",
+      "template": "morning_routine_walkthrough",
+      "voice": "en-IN-NeerjaNeural",
+      "status": "failed",
+      "title": "My simple morning routine for more daily fibre",
+      "file": "out/20261216-144237-1_smart-ways-to-eat-more-fibre.mp4",
+      "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
+    },
+    {
+      "id": "20261216-144458-2",
+      "date": "2026-12-16",
+      "category": "movement",
+      "topic": "desk stretches for neck and shoulders",
+      "template": "simple_checklist",
+      "voice": "en-GB-SoniaNeural",
+      "status": "failed",
+      "title": "Quick Desk Stretches For Neck And Shoulders",
+      "file": "out/20261216-144458-2_desk-stretches-for-neck-and-shoulders.mp4",
+      "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
     }
   ]
 }
