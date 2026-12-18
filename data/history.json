@@ -1501,6 +1501,28 @@
       "title": "Three simple ways to wind down tonight",
       "file": "out/20261217-101641-2_a-calm-wind-down-routine-before-bed.mp4",
       "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
+    },
+    {
+      "id": "20261218-095627-1",
+      "date": "2026-12-18",
+      "category": "mindset",
+      "topic": "how to build a morning routine you can keep",
+      "template": "simple_checklist",
+      "voice": "en-IN-NeerjaNeural",
+      "status": "failed",
+      "error": "Gemini is busy or the free quota is used up for now"
+    },
+    {
+      "id": "20261218-095903-2",
+      "date": "2026-12-18",
+      "category": "nutrition",
+      "topic": "how to cut down on sugary drinks",
+      "template": "mistake_to_avoid",
+      "voice": "en-AU-NatashaNeural",
+      "status": "failed",
+      "title": "Cut Sugary Drinks Without the Struggle",
+      "file": "out/20261218-095903-2_how-to-cut-down-on-sugary-drinks.mp4",
+      "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
     }
   ]
 }
