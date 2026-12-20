@@ -1547,6 +1547,30 @@
       "title": "Easy Overnight Hair Care Routine for Smoother Mornings",
       "file": "out/20261219-093155-2_overnight-hair-care-tips-for-smoother-mo.mp4",
       "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
+    },
+    {
+      "id": "20261220-093833-1",
+      "date": "2026-12-20",
+      "category": "skincare",
+      "topic": "what to look for on a moisturiser label",
+      "template": "before_you_try_this",
+      "voice": "en-US-JennyNeural",
+      "status": "failed",
+      "title": "How to read your moisturiser label like a pro",
+      "file": "out/20261220-093833-1_what-to-look-for-on-a-moisturiser-label.mp4",
+      "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
+    },
+    {
+      "id": "20261220-093902-2",
+      "date": "2026-12-20",
+      "category": "grooming",
+      "topic": "simple dark circle-friendly habits (sleep, hydration, sunscreen)",
+      "template": "three_quick_tips",
+      "voice": "en-AU-NatashaNeural",
+      "status": "failed",
+      "title": "3 Simple Habits for Brighter-Looking Eyes",
+      "file": "out/20261220-093902-2_simple-dark-circle-friendly-habits-sleep.mp4",
+      "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
     }
   ]
 }
