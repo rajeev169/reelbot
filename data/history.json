@@ -1595,6 +1595,30 @@
       "title": "Stop late-night scrolling with this simple swap",
       "file": "out/20261221-110052-2_simple-habits-to-avoid-late-night-scroll.mp4",
       "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
+    },
+    {
+      "id": "20261222-103809-1",
+      "date": "2026-12-22",
+      "category": "skincare",
+      "topic": "a simple 3-step morning skincare routine",
+      "template": "before_you_try_this",
+      "voice": "en-US-JennyNeural",
+      "status": "failed",
+      "title": "A Simple 3-Step Morning Skincare Routine",
+      "file": "out/20261222-103809-1_a-simple-3-step-morning-skincare-routine.mp4",
+      "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
+    },
+    {
+      "id": "20261222-103843-2",
+      "date": "2026-12-22",
+      "category": "nutrition",
+      "topic": "simple breakfast ideas that keep you full",
+      "template": "question_and_answer",
+      "voice": "en-US-AvaNeural",
+      "status": "failed",
+      "title": "Quick breakfast ideas that actually keep you full",
+      "file": "out/20261222-103843-2_simple-breakfast-ideas-that-keep-you-ful.mp4",
+      "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
     }
   ]
 }
