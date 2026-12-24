@@ -1643,6 +1643,30 @@
       "title": "Tiny Mindset Habits Under Ten Minutes",
       "file": "out/20261223-103910-2_small-self-care-habits-that-take-under-1.mp4",
       "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
+    },
+    {
+      "id": "20261224-104713-1",
+      "date": "2026-12-24",
+      "category": "grooming",
+      "topic": "a quick nail care routine at home",
+      "template": "before_you_try_this",
+      "voice": "en-AU-NatashaNeural",
+      "status": "failed",
+      "title": "An Easy Home Nail Care Routine",
+      "file": "out/20261224-104713-1_a-quick-nail-care-routine-at-home.mp4",
+      "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
+    },
+    {
+      "id": "20261224-104846-2",
+      "date": "2026-12-24",
+      "category": "hydration",
+      "topic": "signs your daily routine may need more water",
+      "template": "question_and_answer",
+      "voice": "en-IN-NeerjaNeural",
+      "status": "failed",
+      "title": "Is your daily routine lacking enough water?",
+      "file": "out/20261224-104846-2_signs-your-daily-routine-may-need-more-w.mp4",
+      "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
     }
   ]
 }
