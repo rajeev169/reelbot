@@ -1667,6 +1667,30 @@
       "title": "Is your daily routine lacking enough water?",
       "file": "out/20261224-104846-2_signs-your-daily-routine-may-need-more-w.mp4",
       "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
+    },
+    {
+      "id": "20261225-105609-1",
+      "date": "2026-12-25",
+      "category": "nutrition",
+      "topic": "easy foods that support glowing skin",
+      "template": "morning_routine_walkthrough",
+      "voice": "en-US-AriaNeural",
+      "status": "failed",
+      "title": "My simple morning routine for glowing skin",
+      "file": "out/20261225-105609-1_easy-foods-that-support-glowing-skin.mp4",
+      "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
+    },
+    {
+      "id": "20261225-105639-2",
+      "date": "2026-12-25",
+      "category": "movement",
+      "topic": "a 5-minute morning stretch routine",
+      "template": "mistake_to_avoid",
+      "voice": "en-US-AvaNeural",
+      "status": "failed",
+      "title": "A Gentle 5-Minute Morning Stretch Routine",
+      "file": "out/20261225-105639-2_a-5-minute-morning-stretch-routine.mp4",
+      "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
     }
   ]
 }
