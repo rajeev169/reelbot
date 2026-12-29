@@ -1763,6 +1763,30 @@
       "title": "Gentle Night Routine for Tired Skin",
       "file": "out/20261228-120417-2_how-to-build-a-gentle-night-routine-for-.mp4",
       "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
+    },
+    {
+      "id": "20261229-112818-1",
+      "date": "2026-12-29",
+      "category": "sleep",
+      "topic": "how to make your bedroom better for sleep",
+      "template": "question_and_answer",
+      "voice": "en-US-AriaNeural",
+      "status": "failed",
+      "title": "Create a Cozy Bedroom for Better Sleep",
+      "file": "out/20261229-112818-1_how-to-make-your-bedroom-better-for-slee.mp4",
+      "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
+    },
+    {
+      "id": "20261229-112839-2",
+      "date": "2026-12-29",
+      "category": "grooming",
+      "topic": "lip care basics for dry weather",
+      "template": "three_quick_tips",
+      "voice": "en-IN-NeerjaNeural",
+      "status": "failed",
+      "title": "Three simple steps for soft lips in dry weather",
+      "file": "out/20261229-112839-2_lip-care-basics-for-dry-weather.mp4",
+      "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
     }
   ]
 }
