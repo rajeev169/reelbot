@@ -1835,6 +1835,30 @@
       "title": "Smart Afternoon Snack Swaps For Natural Energy",
       "file": "out/20261231-112452-2_healthy-snack-swaps-for-the-afternoon-sl.mp4",
       "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
+    },
+    {
+      "id": "20270101-113718-1",
+      "date": "2027-01-01",
+      "category": "haircare",
+      "topic": "gentle ways to reduce hair breakage",
+      "template": "question_and_answer",
+      "voice": "en-AU-NatashaNeural",
+      "status": "failed",
+      "title": "Gentle Ways to Reduce Hair Breakage",
+      "file": "out/20270101-113718-1_gentle-ways-to-reduce-hair-breakage.mp4",
+      "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
+    },
+    {
+      "id": "20270101-113750-2",
+      "date": "2027-01-01",
+      "category": "skincare",
+      "topic": "how to patch test a new skincare product",
+      "template": "three_quick_tips",
+      "voice": "en-US-AriaNeural",
+      "status": "failed",
+      "title": "How to Patch Test New Skincare Products",
+      "file": "out/20270101-113750-2_how-to-patch-test-a-new-skincare-product.mp4",
+      "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
     }
   ]
 }
