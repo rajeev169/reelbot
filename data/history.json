@@ -1859,6 +1859,28 @@
       "title": "How to Patch Test New Skincare Products",
       "file": "out/20270101-113750-2_how-to-patch-test-a-new-skincare-product.mp4",
       "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
+    },
+    {
+      "id": "20270102-104133-1",
+      "date": "2027-01-02",
+      "category": "movement",
+      "topic": "desk stretches for neck and shoulders",
+      "template": "question_and_answer",
+      "voice": "en-IN-NeerjaNeural",
+      "status": "failed",
+      "title": "Quick Desk Stretches For Neck And Shoulders",
+      "file": "out/20270102-104133-1_desk-stretches-for-neck-and-shoulders.mp4",
+      "error": "('invalid_request: Missing required parameter: refresh_token', {'error': 'invalid_request', 'error_description': 'Missing required parameter: refresh_token'})"
+    },
+    {
+      "id": "20270102-104201-2",
+      "date": "2027-01-02",
+      "category": "grooming",
+      "topic": "how to prep your skin before makeup",
+      "template": "simple_checklist",
+      "voice": "en-US-JennyNeural",
+      "status": "failed",
+      "error": "Gemini is busy or the free quota is used up for now"
     }
   ]
 }
